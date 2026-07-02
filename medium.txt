@@ -1,0 +1,14 @@
+# Medium questions
+# Format: question|option1|option2|option3|option4|correctOption(1-4)
+What is the largest animal on Earth?|Blue whale|Elephant|Giraffe|Shark|1
+Which country is known as the Land of the Rising Sun?|Japan|Thailand|China|Korea|1
+Which Pakistani city is known as the Manchester of Pakistan?|Islamabad|Lahore|Gujranwala|Faisalabad|4
+What is the longest river in Pakistan?|Ravi|Jhelum|Indus|Chenab|3
+Who was the first woman to become the Chief Minister of a Pakistani province?|Fatima Jinnah|Benazir Bhutto|Hina Rabbani Khar|Sardar Begum|4
+Which planet is known as the Red Planet?|Venus|Mars|Jupiter|Saturn|2
+What is the tallest mountain in the world?|K2|Everest|Kangchenjunga|Nanga Parbat|2
+Which gas do plants absorb from the atmosphere for photosynthesis?|Oxygen|Nitrogen|Carbon Dioxide|Hydrogen|3
+Which Pakistani province is Quetta the capital of?|Sindh|Punjab|Balochistan|Khyber Pakhtunkhwa|3
+What is the chemical symbol for gold?|Ag|Au|Gd|Go|2
+Which ocean is the largest in the world?|Atlantic|Indian|Arctic|Pacific|4
+Who wrote the national anthem of Pakistan?|Allama Iqbal|Hafeez Jullundhri|Faiz Ahmed Faiz|Ahmad Faraz|2

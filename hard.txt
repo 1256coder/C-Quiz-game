@@ -1,0 +1,14 @@
+# Hard questions
+# Format: question|option1|option2|option3|option4|correctOption(1-4)
+Who has constitutional command of Pakistan's armed forces?|Army Chief|Prime Minister|President|Parliament|3
+In which year did Pakistan launch its first satellite, Badr-1?|1990|1992|1995|1998|2
+Which city is home to the Pakistan Stock Exchange (PSX)?|Islamabad|Lahore|Karachi|Peshawar|3
+Which former Pakistani cricketer holds the record for most runs scored in a calendar year in ODI cricket?|Inzamam-ul-Haq|Mohammad Yousuf|Shoaib Malik|Younis Khan|2
+In 2003, which Pakistani cricketer became the first to take 400 wickets in ODIs?|Saqlain Mushtaq|Wasim Akram|Shahid Afridi|Waqar Younis|4
+Which treaty governs water sharing between Pakistan and India?|Simla Agreement|Indus Waters Treaty|Tashkent Declaration|Line of Control Accord|2
+Who was Pakistan's first female Supreme Court judge?|Ayesha Malik|Asma Jahangir|Majida Razvi|Nasira Iqbal|1
+Which Pakistani scientist is known as the father of the country's nuclear programme?|Abdus Salam|Abdul Qadeer Khan|Samar Mubarakmand|Ishfaq Ahmad|2
+What is the deepest point in the ocean called?|Mariana Trench|Tonga Trench|Java Trench|Puerto Rico Trench|1
+Which element has the atomic number 1?|Helium|Hydrogen|Lithium|Carbon|2
+In computer science, what does "MERN" stand for?|MongoDB Express React Node|MySQL Express Ruby Nginx|MongoDB Elastic React Node|MariaDB Express React NoSQL|1
+Which sorting algorithm has an average time complexity of O(n log n) and is comparison-based, using a divide-and-conquer pivot strategy?|Bubble Sort|Quick Sort|Insertion Sort|Counting Sort|2

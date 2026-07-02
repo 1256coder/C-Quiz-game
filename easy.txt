@@ -1,0 +1,14 @@
+# Easy questions
+# Format: question|option1|option2|option3|option4|correctOption(1-4)
+Which city is known as the City of Gardens in Pakistan?|Islamabad|Lahore|Karachi|Multan|2
+Who was the first woman to serve as the Prime Minister of Pakistan?|Asma Jahangir|Hina Rabbani Khar|Benazir Bhutto|Fatima Jinnah|3
+In which year did Pakistan and India first go to war after the creation of Pakistan?|1947|1956|1965|1971|3
+Which region in Pakistan is known for the Hunza Valley?|Khyber Pakhtunkhwa|Gilgit-Baltistan|Balochistan|Azad Kashmir|2
+In which year was Pakistan's first nuclear test conducted?|1992|1995|1998|2000|3
+What is the capital of Pakistan?|Karachi|Lahore|Islamabad|Peshawar|3
+Which is the national language of Pakistan?|Punjabi|Urdu|Pashto|Sindhi|2
+What is the national sport of Pakistan?|Cricket|Field Hockey|Football|Kabaddi|2
+Which mountain range is located in northern Pakistan?|Himalayas|Karakoram|Andes|Alps|2
+What is the currency of Pakistan?|Rupee|Dinar|Taka|Riyal|1
+Which sea borders southern Pakistan?|Red Sea|Arabian Sea|Caspian Sea|Black Sea|2
+Who is known as the founder of Pakistan?|Allama Iqbal|Liaquat Ali Khan|Muhammad Ali Jinnah|Sir Syed Ahmad Khan|3
