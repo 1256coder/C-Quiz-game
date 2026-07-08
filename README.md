@@ -133,6 +133,7 @@ Linux/macOS
 ---
 
 ## 👨‍💻 Author
+Taha Ali
 
 Developed as a C++ programming project to demonstrate file handling, randomization, modular programming, and console application development.
 
